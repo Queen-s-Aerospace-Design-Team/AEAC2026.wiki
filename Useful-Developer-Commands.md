@@ -1,5 +1,3 @@
-# Useful Developer Commands
-
 # `sros`
 
 The QADT devcontainer has a custom command **`sros`** which can be used to quickly source the `install/setup.sh` script required for ROS to located newly built ROS executables (typically used after `colcon build`). Under the hood, this has been implemented as an **alias** in the `~/.bashrc` and `~/.zshrc` files as:
