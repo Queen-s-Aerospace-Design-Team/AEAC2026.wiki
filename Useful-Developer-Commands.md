@@ -1,8 +1,25 @@
 # Building your ROS packages with `colcon build`
 
-Every time you edit your ROS packages, you must build them into 
+Every time you edit or create new ROS packages, you must build them using **`colcon build`**. Once again, ROS packages are held in the `src` directory under `AEAC2026/ros_ws` and `colcon build` will build all packages under the `src` directory from which you called it. Navigate to your ROS workspace directory and run:
 
-# `sros`
+```bash
+cd ~/AEAC2026/ros_ws
+colcon build # This will create an install/, build/, and log/ directory
+```
+
+Now your packages are built and can then be 'sourced' with the command:
+
+```bash
+source install/setup.sh
+```
+
+OR
+
+```bash
+sros # an alias for 'source install/setup.sh'
+```
+
+# Sourcing your built ROS packages with `sros`
 
 The QADT devcontainer has a custom command **`sros`** which can be used to quickly source the `install/setup.sh` script required for ROS to located newly built ROS executables (typically used after `colcon build`). Under the hood, this has been implemented as an **alias** in the `~/.bashrc` and `~/.zshrc` files as:
 
