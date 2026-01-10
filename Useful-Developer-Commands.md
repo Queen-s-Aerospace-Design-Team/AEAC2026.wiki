@@ -31,7 +31,7 @@ Use this command as a quick way to source your ros environment when under your `
 
 ```bash
 cd ~/AEAC2026/ros_ws/src
-sros # same as source install/setup.sh
+sros # same as 'source install/setup.sh'
 ```
 
 # Building and Launching PX4 SITL 
