@@ -16,3 +16,13 @@ SITL (Software In The Loop) is the PX4 simulation environment. Typically, when d
 cd ~/PX4-Autopilot
 make px4_sitl gz_x500
 ```
+
+# Connecting to your Dev Container through the Terminal
+
+After opening your dev container is VSCode, you may use your own terminal app to connect to the container by typing the following command:
+
+In your WSL Terminal, Mac Terminal, or Linux Terminal type:
+
+```bash
+docker exec -it qadt-devcontainer /bin/zsh # or do /bin/bash if it fails to detect zsh
+```
