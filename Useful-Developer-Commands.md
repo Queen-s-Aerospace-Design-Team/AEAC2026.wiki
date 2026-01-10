@@ -6,7 +6,12 @@ The QADT devcontainer has a custom command **`sros`** which can be used to quick
 alias sros="source install/setup.sh"
 ```
 
-Use this command as a quick way to source your ros environment when under your `ros_ws` or equivalent ros workspace directory.
+Use this command as a quick way to source your ros environment when under your `ros_ws` or equivalent ros workspace directory. Under `ros_ws/src` enter:
+
+```bash
+cd ~/AEAC2026/ros_ws/src
+sros # same as source install/setup.sh
+```
 
 # Building and Launching PX4 SITL 
 
