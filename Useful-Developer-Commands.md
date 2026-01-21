@@ -52,3 +52,15 @@ In your WSL Terminal, Mac Terminal, or Linux Terminal type:
 ```bash
 docker exec -it qadt-devcontainer /bin/zsh # or do /bin/bash if it fails to detect zsh
 ```
+
+# Simulating an x500 drone with a depth camera for visualizing point clouds
+
+Inside the AEAC2026 repo, I have added a script under the `scripts` directory called `simulateDepth.sh`. This script will automatically launch the command `make px4_sitl gz_x500_depth_walls` to simulate the px4_stil running an x500 drone with a depth camera (via the `_depth` argument) inside the 'walls' gazebo world (via the `_walls` argument). An `rviz2` and `rqt` window will appear showing the point cloud and camera view, respectively.
+
+Run this with the command:
+
+```bash
+cd ~/AEAC2026
+./scripts/simulateDepth.sh # './' is used to launch scripts or executables
+```
+
